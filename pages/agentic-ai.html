@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Agentic AI · Continuous Improvement</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a href="../index.html" class="brand">
+      <span class="mark">CI</span>
+      <span class="brand-group">
+        <span>Continuous Improvement</span>
+        <span class="brand-sub">Accenture · AIS for Challenger</span>
+      </span>
+    </a>
+    <nav class="nav">
+      <a href="../index.html">Overview</a>
+      <a href="automation.html">Automation</a>
+      <a href="generative-ai.html">Generative&nbsp;AI</a>
+      <a href="agentic-ai.html" class="active">Agentic&nbsp;AI</a>
+      <a href="roadmap.html">Roadmap</a>
+    </nav>
+    <a href="contact.html" class="btn btn-primary">Engage us</a>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="../index.html">Overview</a><span>/</span>Agentic AI</div>
+    <span class="badge-status"><span class="dot"></span>Stream 03 · Piloting</span>
+    <h1 style="margin-top:16px;">Agents that close the loop, not just suggest the next step.</h1>
+    <p style="max-width:60ch; font-size:18px;">
+      Agentic AI moves beyond content generation. Given a goal and a policy, agents plan across tools, gather evidence, act, and verify outcomes — keeping humans in the approve/decline seat, not the data-gathering seat.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container two-col">
+    <div>
+      <div class="content-card">
+        <h3>Design principles</h3>
+        <ul>
+          <li><strong style="color:var(--navy-900);">Narrow goals, clear policies.</strong> Every agent has a bounded objective and explicit do-not-cross rules.</li>
+          <li><strong style="color:var(--navy-900);">Tool use, not tool sprawl.</strong> Agents integrate with ServiceNow, monitoring, CMDB, and knowledge sources — nothing that isn't needed.</li>
+          <li><strong style="color:var(--navy-900);">Human approval at every irreversible step.</strong> Low-risk actions proceed; anything touching production requires human confirmation.</li>
+          <li><strong style="color:var(--navy-900);">Full audit trail.</strong> Every plan step, tool call, and decision is logged and replayable.</li>
+          <li><strong style="color:var(--navy-900);">Graceful handoff.</strong> When confidence drops, the agent escalates with full context — no cold handover to a human.</li>
+        </ul>
+      </div>
+
+      <div class="content-card">
+        <h3>Active pilots</h3>
+        <div class="usecase-list">
+          <div class="usecase">
+            <div class="usecase-num">01</div>
+            <div>
+              <p class="usecase-title">Autonomous P3/P4 incident agent</p>
+              <p class="usecase-desc">Triages, investigates across logs and monitoring, proposes a fix, executes on approval, and writes the ticket close-out.</p>
+            </div>
+            <div class="usecase-impact">Pilot</div>
+          </div>
+          <div class="usecase">
+            <div class="usecase-num">02</div>
+            <div>
+              <p class="usecase-title">Change-risk co-pilot</p>
+              <p class="usecase-desc">Multi-step reasoning over CMDB, upstream/downstream dependencies, past failures and freeze calendars — outputs a risk score and rationale for CAB.</p>
+            </div>
+            <div class="usecase-impact">Pilot</div>
+          </div>
+          <div class="usecase">
+            <div class="usecase-num">03</div>
+            <div>
+              <p class="usecase-title">SLA-at-risk agent</p>
+              <p class="usecase-desc">Watches the queue, predicts breach risk, reassigns work and nudges owners — reducing avoidable SLA misses.</p>
+            </div>
+            <div class="usecase-impact">Design</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="content-card">
+        <h3>Architecture at a glance</h3>
+        <p>Agents are built on a controlled orchestration layer with a tool registry, policy engine, and conversation memory scoped per incident. Foundation models are accessed through the approved tenant; tool calls are mediated by an IAM-aware proxy so agents only have the access their human sponsor has.</p>
+        <p>We deliberately keep the agent surface small — better a handful of high-trust agents in production than a swarm of fragile ones.</p>
+      </div>
+    </div>
+
+    <aside class="side-card">
+      <h4>Stream at a glance</h4>
+      <div class="meta-row"><span class="label">Status</span><span class="val">Piloting</span></div>
+      <div class="meta-row"><span class="label">Pilots live</span><span class="val">2</span></div>
+      <div class="meta-row"><span class="label">In design</span><span class="val">1</span></div>
+      <div class="meta-row"><span class="label">Approval</span><span class="val">Human-in-loop</span></div>
+      <div class="meta-row"><span class="label">Audit</span><span class="val">Full replay</span></div>
+      <div class="meta-row"><span class="label">FY26 target</span><span class="val">5 in production</span></div>
+      <p style="color:rgba(255,255,255,0.7); font-size:13px; margin-top:20px;">Agentic use cases are deliberately selected for bounded risk and clear value. We graduate pilots to production only after policy and audit reviews pass.</p>
+      <a href="contact.html" class="btn" style="background:var(--teal-600); color:white; margin-top:12px; width:100%; justify-content:center;">Discuss an agent</a>
+    </aside>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Accenture · For Challenger AIS engagement · Internal use</span>
+      <span><a href="../index.html" style="color:var(--teal-500);">← Back to overview</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

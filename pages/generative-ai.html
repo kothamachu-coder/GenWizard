@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Generative AI · Continuous Improvement</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a href="../index.html" class="brand">
+      <span class="mark">CI</span>
+      <span class="brand-group">
+        <span>Continuous Improvement</span>
+        <span class="brand-sub">Accenture · AIS for Challenger</span>
+      </span>
+    </a>
+    <nav class="nav">
+      <a href="../index.html">Overview</a>
+      <a href="automation.html">Automation</a>
+      <a href="generative-ai.html" class="active">Generative&nbsp;AI</a>
+      <a href="agentic-ai.html">Agentic&nbsp;AI</a>
+      <a href="roadmap.html">Roadmap</a>
+    </nav>
+    <a href="contact.html" class="btn btn-primary">Engage us</a>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="../index.html">Overview</a><span>/</span>Generative AI</div>
+    <span class="badge-status"><span class="dot"></span>Stream 02 · Scaling</span>
+    <h1 style="margin-top:16px;">Generative AI that augments every analyst.</h1>
+    <p style="max-width:60ch; font-size:18px;">
+      Support engineers should never face a blank page. GenAI reads the ticket, the system context and the historical knowledge — then drafts the first response, the RCA, and the knowledge article so humans only edit and approve.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container two-col">
+    <div>
+      <div class="content-card">
+        <h3>Where we apply it</h3>
+        <p>Generative AI is deployed at the touchpoints where language is the bottleneck: summarising a thread, drafting a reply, writing an RCA, explaining legacy code, and turning raw telemetry into a narrative.</p>
+        <ul>
+          <li>L1/L2 co-pilot embedded in ServiceNow and Teams</li>
+          <li>Incident summary &amp; root-cause narrative generation</li>
+          <li>Knowledge article drafting from resolved tickets</li>
+          <li>Legacy application explainer for onboarding</li>
+          <li>Change-record readability and risk summary</li>
+          <li>Post-incident review drafting from timeline data</li>
+        </ul>
+      </div>
+
+      <div class="content-card">
+        <h3>Live &amp; in-pilot use cases</h3>
+        <div class="usecase-list">
+          <div class="usecase">
+            <div class="usecase-num">01</div>
+            <div>
+              <p class="usecase-title">L1 co-pilot in ServiceNow</p>
+              <p class="usecase-desc">Retrieves similar past tickets, summarises them, drafts response and flags the recommended resolution path.</p>
+            </div>
+            <div class="usecase-impact">Live</div>
+          </div>
+          <div class="usecase">
+            <div class="usecase-num">02</div>
+            <div>
+              <p class="usecase-title">RCA generator</p>
+              <p class="usecase-desc">Ingests timeline, logs, and chat transcripts to produce a first-draft RCA in the approved template.</p>
+            </div>
+            <div class="usecase-impact">Live</div>
+          </div>
+          <div class="usecase">
+            <div class="usecase-num">03</div>
+            <div>
+              <p class="usecase-title">Knowledge harvester</p>
+              <p class="usecase-desc">Scans resolved tickets weekly and proposes new KB articles for SME review — closing the knowledge loop.</p>
+            </div>
+            <div class="usecase-impact">Pilot</div>
+          </div>
+          <div class="usecase">
+            <div class="usecase-num">04</div>
+            <div>
+              <p class="usecase-title">Legacy-code explainer</p>
+              <p class="usecase-desc">On-demand documentation for unmaintained apps — endpoint maps, data flows, and suspected dead code.</p>
+            </div>
+            <div class="usecase-impact">Pilot</div>
+          </div>
+          <div class="usecase">
+            <div class="usecase-num">05</div>
+            <div>
+              <p class="usecase-title">Change-record summariser</p>
+              <p class="usecase-desc">Produces a one-paragraph plain-English summary and risk callouts for CAB reviewers.</p>
+            </div>
+            <div class="usecase-impact">Live</div>
+          </div>
+          <div class="usecase">
+            <div class="usecase-num">06</div>
+            <div>
+              <p class="usecase-title">Ticket-to-insight digest</p>
+              <p class="usecase-desc">Weekly exec digest: trending incident themes, emerging risks, user pain points — auto-drafted, human approved.</p>
+            </div>
+            <div class="usecase-impact">Pilot</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="content-card">
+        <h3>Guardrails &amp; governance</h3>
+        <p>All GenAI use cases run inside Challenger's approved Azure OpenAI tenant. Prompts and outputs are logged; PII is redacted before model calls; responses require human review before customer-facing use. Model choice and grounding sources are documented per use case and reviewed quarterly.</p>
+      </div>
+    </div>
+
+    <aside class="side-card">
+      <h4>Stream at a glance</h4>
+      <div class="meta-row"><span class="label">Status</span><span class="val">Scaling</span></div>
+      <div class="meta-row"><span class="label">Model host</span><span class="val">Azure OpenAI</span></div>
+      <div class="meta-row"><span class="label">Live</span><span class="val">3 use cases</span></div>
+      <div class="meta-row"><span class="label">In pilot</span><span class="val">3 use cases</span></div>
+      <div class="meta-row"><span class="label">Eval cadence</span><span class="val">Quarterly</span></div>
+      <div class="meta-row"><span class="label">Data residency</span><span class="val">Australia East</span></div>
+      <p style="color:rgba(255,255,255,0.7); font-size:13px; margin-top:20px;">Every GenAI output is traceable — prompt, model version, grounding source, reviewer and decision.</p>
+      <a href="contact.html" class="btn" style="background:var(--teal-600); color:white; margin-top:12px; width:100%; justify-content:center;">Request a demo</a>
+    </aside>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Accenture · For Challenger AIS engagement · Internal use</span>
+      <span><a href="../index.html" style="color:var(--teal-500);">← Back to overview</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

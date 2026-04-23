@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Roadmap · Continuous Improvement</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../css/styles.css" />
+<style>
+  .timeline {
+    position: relative;
+    padding: 20px 0 0 0;
+  }
+  .quarter {
+    background: var(--white);
+    border: 1px solid var(--ink-100);
+    border-radius: var(--radius-lg);
+    padding: 28px 32px;
+    margin-bottom: 16px;
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 32px;
+    transition: border-color .2s var(--ease-out), transform .2s var(--ease-out);
+  }
+  .quarter:hover { border-color: var(--teal-600); }
+  .quarter-label {
+    font-family: var(--font-display);
+    color: var(--navy-900);
+    font-size: 1.5rem;
+    line-height: 1;
+    letter-spacing: -0.01em;
+    border-left: 3px solid var(--teal-600);
+    padding-left: 14px;
+  }
+  .quarter-label small {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--ink-500);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-top: 6px;
+  }
+  .quarter-items { display: grid; gap: 10px; }
+  .q-item {
+    display: grid;
+    grid-template-columns: 100px 1fr auto;
+    gap: 20px;
+    align-items: center;
+    padding: 14px 0;
+    border-top: 1px solid var(--ink-100);
+  }
+  .q-item:first-child { border-top: none; padding-top: 0; }
+  .q-tag {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 999px;
+    text-align: center;
+    background: var(--teal-50);
+    color: var(--teal-800);
+  }
+  .q-tag.gen { background: #EFE9F9; color: #4B2C91; }
+  .q-tag.agent { background: #FBEFE6; color: #924014; }
+  .q-tag.auto { background: var(--teal-50); color: var(--teal-800); }
+  .q-title { color: var(--navy-900); font-weight: 500; }
+  .q-status { font-family: var(--font-mono); font-size: 12px; color: var(--ink-500); letter-spacing: 0.05em; text-transform: uppercase; }
+  .q-status.live { color: var(--success); }
+  .q-status.pilot { color: var(--warning); }
+  @media (max-width: 720px) {
+    .quarter { grid-template-columns: 1fr; gap: 16px; }
+    .q-item { grid-template-columns: 1fr; gap: 6px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a href="../index.html" class="brand">
+      <span class="mark">CI</span>
+      <span class="brand-group">
+        <span>Continuous Improvement</span>
+        <span class="brand-sub">Accenture · AIS for Challenger</span>
+      </span>
+    </a>
+    <nav class="nav">
+      <a href="../index.html">Overview</a>
+      <a href="automation.html">Automation</a>
+      <a href="generative-ai.html">Generative&nbsp;AI</a>
+      <a href="agentic-ai.html">Agentic&nbsp;AI</a>
+      <a href="roadmap.html" class="active">Roadmap</a>
+    </nav>
+    <a href="contact.html" class="btn btn-primary">Engage us</a>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="../index.html">Overview</a><span>/</span>Roadmap</div>
+    <h1 style="margin-top:16px;">FY26 delivery roadmap.</h1>
+    <p style="max-width:60ch; font-size:18px;">A rolling view of what's in flight, what's next, and what's earning its way into the pipeline. Reviewed at the monthly CI council with Challenger stakeholders.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+
+    <div class="timeline">
+
+      <div class="quarter">
+        <div class="quarter-label">Q1<small>Jul – Sep 2025</small></div>
+        <div class="quarter-items">
+          <div class="q-item"><span class="q-tag auto">Automation</span><span class="q-title">Run-book automation for top-10 incident types</span><span class="q-status live">Live</span></div>
+          <div class="q-item"><span class="q-tag auto">Automation</span><span class="q-title">ServiceNow – Teams ChatOps bridge</span><span class="q-status live">Live</span></div>
+          <div class="q-item"><span class="q-tag gen">GenAI</span><span class="q-title">L1 co-pilot MVP in ServiceNow</span><span class="q-status live">Live</span></div>
+        </div>
+      </div>
+
+      <div class="quarter">
+        <div class="quarter-label">Q2<small>Oct – Dec 2025</small></div>
+        <div class="quarter-items">
+          <div class="q-item"><span class="q-tag gen">GenAI</span><span class="q-title">RCA generator &amp; post-incident review drafts</span><span class="q-status live">Live</span></div>
+          <div class="q-item"><span class="q-tag gen">GenAI</span><span class="q-title">Change-record summariser for CAB</span><span class="q-status live">Live</span></div>
+          <div class="q-item"><span class="q-tag auto">Automation</span><span class="q-title">Certificate-expiry workflow</span><span class="q-status live">Live</span></div>
+          <div class="q-item"><span class="q-tag agent">Agentic</span><span class="q-title">P3/P4 incident agent — sandbox pilot</span><span class="q-status pilot">Pilot</span></div>
+        </div>
+      </div>
+
+      <div class="quarter">
+        <div class="quarter-label">Q3<small>Jan – Mar 2026</small></div>
+        <div class="quarter-items">
+          <div class="q-item"><span class="q-tag gen">GenAI</span><span class="q-title">Knowledge harvester — KB articles from resolved tickets</span><span class="q-status pilot">Pilot</span></div>
+          <div class="q-item"><span class="q-tag gen">GenAI</span><span class="q-title">Legacy-code explainer for onboarding</span><span class="q-status pilot">Pilot</span></div>
+          <div class="q-item"><span class="q-tag agent">Agentic</span><span class="q-title">Change-risk co-pilot</span><span class="q-status pilot">Pilot</span></div>
+          <div class="q-item"><span class="q-tag auto">Automation</span><span class="q-title">Self-service environment refresh</span><span class="q-status">In build</span></div>
+        </div>
+      </div>
+
+      <div class="quarter">
+        <div class="quarter-label">Q4<small>Apr – Jun 2026</small></div>
+        <div class="quarter-items">
+          <div class="q-item"><span class="q-tag agent">Agentic</span><span class="q-title">P3/P4 incident agent — production rollout</span><span class="q-status">Planned</span></div>
+          <div class="q-item"><span class="q-tag agent">Agentic</span><span class="q-title">SLA-at-risk agent (design)</span><span class="q-status">Planned</span></div>
+          <div class="q-item"><span class="q-tag gen">GenAI</span><span class="q-title">Weekly exec insight digest</span><span class="q-status">Planned</span></div>
+          <div class="q-item"><span class="q-tag auto">Automation</span><span class="q-title">Expand automation catalogue to 40 live</span><span class="q-status">Planned</span></div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="content-card" style="margin-top:40px;">
+      <h3>How the roadmap evolves</h3>
+      <p>Every use case earns its place on the roadmap through three gates: business value (measurable outcome tied to AIS SLAs or cost), feasibility (data availability, risk, tooling), and stakeholder sponsorship. The CI council meets monthly; candidates outside this cadence can still be proposed — see the engagement model.</p>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Accenture · For Challenger AIS engagement · Internal use</span>
+      <span><a href="../index.html" style="color:var(--teal-500);">← Back to overview</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

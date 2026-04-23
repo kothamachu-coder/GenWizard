@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Engage us · Continuous Improvement</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../css/styles.css" />
+<style>
+  .form-field { margin-bottom: 18px; }
+  .form-field label {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--navy-900);
+    margin-bottom: 8px;
+  }
+  .form-field input,
+  .form-field select,
+  .form-field textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--ink-200);
+    border-radius: var(--radius-sm);
+    font-family: inherit;
+    font-size: 14px;
+    background: var(--white);
+    color: var(--ink-900);
+    transition: border-color .2s var(--ease-out), box-shadow .2s var(--ease-out);
+  }
+  .form-field input:focus,
+  .form-field select:focus,
+  .form-field textarea:focus {
+    outline: none;
+    border-color: var(--teal-600);
+    box-shadow: 0 0 0 3px rgba(0,169,172,0.15);
+  }
+  .form-field textarea { min-height: 120px; resize: vertical; }
+  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 600px) { .form-grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a href="../index.html" class="brand">
+      <span class="mark">CI</span>
+      <span class="brand-group">
+        <span>Continuous Improvement</span>
+        <span class="brand-sub">Accenture · AIS for Challenger</span>
+      </span>
+    </a>
+    <nav class="nav">
+      <a href="../index.html">Overview</a>
+      <a href="automation.html">Automation</a>
+      <a href="generative-ai.html">Generative&nbsp;AI</a>
+      <a href="agentic-ai.html">Agentic&nbsp;AI</a>
+      <a href="roadmap.html">Roadmap</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="../index.html">Overview</a><span>/</span>Engage us</div>
+    <h1 style="margin-top:16px;">Got an idea? Let's find out if it fits the pipeline.</h1>
+    <p style="max-width:60ch; font-size:18px;">Propose a use case, request a demo, or meet the team. We respond within two business days.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container two-col">
+    <div>
+      <div class="content-card">
+        <h3>Submit a use-case idea</h3>
+        <p>Tell us the pain point and the outcome you have in mind — we'll come back with a fit-gap assessment and a rough ROI estimate.</p>
+        <form onsubmit="event.preventDefault(); alert('Thanks — this demo site does not submit data. Connect to your real endpoint in production.');">
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="name">Your name</label>
+              <input id="name" type="text" placeholder="Jane Patel" required />
+            </div>
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input id="email" type="email" placeholder="jane.patel@accenture.com" required />
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="stream">Stream</label>
+            <select id="stream">
+              <option>Automation</option>
+              <option>Generative AI</option>
+              <option>Agentic AI</option>
+              <option>Not sure — help me scope</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="idea">Describe the use case</label>
+            <textarea id="idea" placeholder="What's the pain point, who feels it, how often, and what outcome would success look like?"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Submit proposal
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+        </form>
+      </div>
+
+      <div class="content-card">
+        <h3>How engagements work</h3>
+        <ul>
+          <li><strong style="color:var(--navy-900);">Week 0:</strong> Intake &amp; fit-gap — we confirm business value and feasibility.</li>
+          <li><strong style="color:var(--navy-900);">Week 1–2:</strong> Rapid design and scoping with the stream owner.</li>
+          <li><strong style="color:var(--navy-900);">Week 3–6:</strong> Build &amp; validate in a controlled environment.</li>
+          <li><strong style="color:var(--navy-900);">Week 7+:</strong> Pilot with real users, measure against KPIs, graduate or retire.</li>
+        </ul>
+      </div>
+    </div>
+
+    <aside class="side-card">
+      <h4>Direct contacts</h4>
+      <div class="meta-row"><span class="label">CI Lead</span><span class="val">A. Nair</span></div>
+      <div class="meta-row"><span class="label">Automation CoE</span><span class="val">M. Lee</span></div>
+      <div class="meta-row"><span class="label">GenAI Lead</span><span class="val">R. Shah</span></div>
+      <div class="meta-row"><span class="label">Agentic Lead</span><span class="val">T. Ortega</span></div>
+      <div class="meta-row"><span class="label">Response SLA</span><span class="val">2 business days</span></div>
+      <p style="color:rgba(255,255,255,0.7); font-size:13px; margin-top:20px;">Challenger AIS stakeholders: reach out via your Accenture delivery lead or the #ci-council Teams channel.</p>
+    </aside>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Accenture · For Challenger AIS engagement · Internal use</span>
+      <span><a href="../index.html" style="color:var(--teal-500);">← Back to overview</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

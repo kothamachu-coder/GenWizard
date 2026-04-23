@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Automation · Continuous Improvement</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a href="../index.html" class="brand">
+      <span class="mark">CI</span>
+      <span class="brand-group">
+        <span>Continuous Improvement</span>
+        <span class="brand-sub">Accenture · AIS for Challenger</span>
+      </span>
+    </a>
+    <nav class="nav">
+      <a href="../index.html">Overview</a>
+      <a href="automation.html" class="active">Automation</a>
+      <a href="generative-ai.html">Generative&nbsp;AI</a>
+      <a href="agentic-ai.html">Agentic&nbsp;AI</a>
+      <a href="roadmap.html">Roadmap</a>
+    </nav>
+    <a href="contact.html" class="btn btn-primary">Engage us</a>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="../index.html">Overview</a><span>/</span>Automation</div>
+    <span class="badge-status"><span class="dot"></span>Stream 01 · In production</span>
+    <h1 style="margin-top:16px;">Deterministic automation — the foundation.</h1>
+    <p style="max-width:60ch; font-size:18px;">
+      Before AI earns its seat at the table, the boring work has to disappear. This stream focuses on
+      eliminating repetitive operational tasks through event-driven scripts, ChatOps, and self-healing playbooks.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container two-col">
+    <div>
+      <div class="content-card">
+        <h3>Scope</h3>
+        <p>Applications and infrastructure tickets that recur with a known resolution path. Targets for automation are selected monthly from the top-50 by volume and mean time to resolve.</p>
+        <ul>
+          <li>Password resets, account unlocks, group membership requests</li>
+          <li>Disk space, service restart, queue-drain remediations</li>
+          <li>Batch-job failure retries with idempotent safety checks</li>
+          <li>Certificate renewals, endpoint patching verifications</li>
+          <li>Environment refresh and test-data provisioning</li>
+        </ul>
+      </div>
+
+      <div class="content-card">
+        <h3>Active use cases</h3>
+        <div class="usecase-list">
+          <div class="usecase">
+            <div class="usecase-num">01</div>
+            <div>
+              <p class="usecase-title">Auto-remediation of disk-full alerts</p>
+              <p class="usecase-desc">Log-rotation and archival triggered on threshold breach, with rollback if free-space gain is insufficient.</p>
+            </div>
+            <div class="usecase-impact">−92% tickets</div>
+          </div>
+          <div class="usecase">
+            <div class="usecase-num">02</div>
+            <div>
+              <p class="usecase-title">Batch-job failure replay</p>
+              <p class="usecase-desc">Safe replay wrapper for idempotent jobs with state validation and escalation on hard-fail.</p>
+            </div>
+            <div class="usecase-impact">4.2h saved/day</div>
+          </div>
+          <div class="usecase">
+            <div class="usecase-num">03</div>
+            <div>
+              <p class="usecase-title">Access request ChatOps bot</p>
+              <p class="usecase-desc">Teams-based guided flow for standard entitlements, auto-approved against policy, auto-provisioned on confirmation.</p>
+            </div>
+            <div class="usecase-impact">SLA: 2 min</div>
+          </div>
+          <div class="usecase">
+            <div class="usecase-num">04</div>
+            <div>
+              <p class="usecase-title">Environment refresh</p>
+              <p class="usecase-desc">Self-service rebuild of lower environments from latest golden image, with data masking for compliance.</p>
+            </div>
+            <div class="usecase-impact">3d → 45m</div>
+          </div>
+          <div class="usecase">
+            <div class="usecase-num">05</div>
+            <div>
+              <p class="usecase-title">Certificate-expiry workflow</p>
+              <p class="usecase-desc">T-30 detection, auto-raise change, renew, deploy, validate — with fallback alert to on-call.</p>
+            </div>
+            <div class="usecase-impact">0 outages YTD</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="content-card">
+        <h3>How we deliver</h3>
+        <p>A standing automation squad of 3 engineers runs a two-week cadence: discover, design, build, validate, cut over. Every automation is logged in a shared catalogue with source, owner, KPIs and exception routes.</p>
+        <p>Platform of record: ServiceNow, with remediation executed via Ansible, Azure Automation, and native runbooks.</p>
+      </div>
+    </div>
+
+    <aside class="side-card">
+      <h4>Stream at a glance</h4>
+      <div class="meta-row"><span class="label">Status</span><span class="val">In production</span></div>
+      <div class="meta-row"><span class="label">Owner</span><span class="val">Automation CoE</span></div>
+      <div class="meta-row"><span class="label">Cadence</span><span class="val">Fortnightly</span></div>
+      <div class="meta-row"><span class="label">Active automations</span><span class="val">18</span></div>
+      <div class="meta-row"><span class="label">Pipeline</span><span class="val">11 in design</span></div>
+      <div class="meta-row"><span class="label">FY26 target</span><span class="val">40 live</span></div>
+      <p style="color:rgba(255,255,255,0.7); font-size:13px; margin-top:20px;">Automation candidates are reviewed at the monthly CI council and prioritised by volume × time-saved × risk.</p>
+      <a href="contact.html" class="btn" style="background:var(--teal-600); color:white; margin-top:12px; width:100%; justify-content:center;">Propose a candidate</a>
+    </aside>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Accenture · For Challenger AIS engagement · Internal use</span>
+      <span><a href="../index.html" style="color:var(--teal-500);">← Back to overview</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
